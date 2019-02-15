@@ -1,0 +1,1 @@
+Här kommer en lista med olika kommandon i Linux och vad de används till:
