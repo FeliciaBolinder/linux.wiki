@@ -1,6 +1,6 @@
 **shutdown:** Används för att stänga ner dator
 
-**shutdown -c: **Avbryter tidigare kommando
+**shutdown -c: ** Avbryter tidigare kommando
 
 **ls:** Visar lista på directorys med lite detaljer
 
@@ -14,7 +14,7 @@
 
 **mkdir:** Skapar ett directory. Skriv in mkdir _filnamn_ för att skapa
 
-**sudo: ** Skrivs in före kommando för att ge tillåtelse att installera, uppdatera eller ta bort program.
+**sudo:** Skrivs in före kommando för att ge tillåtelse att installera, uppdatera eller ta bort program.
 
 **mv:** "Overwrites" filer
 
