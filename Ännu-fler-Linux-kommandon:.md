@@ -1,8 +1,8 @@
-**http**: Hypertext Transfer Protocol
+**http**: Hypertext Transfer Protocol. Använder port 80.
 
 ***
 
-**https**: Hypertext Transfer Protocol Secure - "säkrare" http
+**https**: Hypertext Transfer Protocol Secure - "säkrare" http. Använder port 443.
 
 ***
 
@@ -10,11 +10,11 @@
 
 ***
 
-**mysql**: Databashanterare.
+**mysql**: Databashanterare. Använder port 3306.
 
 ***
 
-**ssh**: Secure shell. Ett protokoll som används för att säkert ansluta sig mot andra datorer över internet.
+**ssh**: Secure shell. Ett protokoll som används för att säkert ansluta sig mot andra datorer över internet. Använder port 22.
 
 ***
 
@@ -38,8 +38,10 @@
 
 ***
 
-**ftp**: File transfer protocoll - Ett filöverföringsprotokoll som möjliggör överföring av filer mellan datorer på Internet. 
+**ftp**: File transfer protocoll - Ett filöverföringsprotokoll som möjliggör överföring av filer mellan datorer på Internet. Använder port 20/21.
 
 ***
 
 **smtp**: Simple Mail Transfer Protocol - Det vanligaste kommunikationsprotokollet för att leverera elektronisk post. 
+
+***
