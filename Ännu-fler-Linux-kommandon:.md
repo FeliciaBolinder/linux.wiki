@@ -22,11 +22,11 @@
 
 ***
 
-**pns**:
+**pns**: Principles of Networked Systems
 
 ***
 
-**portar**:
+**portar**: Portering - ett datorprogram skrivs om för att kunna kompileras och fungera på en annan plattform.
 
 ***
 
