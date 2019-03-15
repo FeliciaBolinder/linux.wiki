@@ -30,16 +30,16 @@
 
 ***
 
-**wifi/säkerhet**:
+**wifi-säkerhet**: Finns olika typer som är olika effektiva.
 
 ***
 
-**telnet**:
+**telnet**: Ett nätverksprotokoll för Internet främst avsett för textbaserad inloggning på olika datorer + annan textbaserad komunikation.
 
 ***
 
-**ftp**:
+**ftp**: File transfer protocoll - Ett filöverföringsprotokoll som möjliggör överföring av filer mellan datorer på Internet. 
 
 ***
 
-**smtp**:
+**smtp**: Simple Mail Transfer Protocol - Det vanligaste kommunikationsprotokollet för att leverera elektronisk post. 
