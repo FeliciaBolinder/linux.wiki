@@ -6,7 +6,7 @@
 
 ***
 
-**tcp/ip**: Transmission Control Protocol - Förbindelseorienterat dataöverföringsprotokoll som används för huvuddelen av all kommunikation över Internet. 
+**tcp/ip**: Transmission Control Protocol - Förbindelseorienterat dataöverföringsprotokoll som används för huvuddelen av all kommunikation över Internet. Använder port 1.
 
 ***
 
@@ -18,11 +18,11 @@
 
 ***
 
-**udp**: User Datagram Protocol -Ett förbindelselöst protokoll i transportskiktet för att skicka datagram över ett IP-nätverk.
+**udp**: User Datagram Protocol -Ett förbindelselöst protokoll i transportskiktet för att skicka datagram över ett IP-nätverk. Använder port 5.
 
 ***
 
-**pns**: Principles of Networked Systems
+**pns**: Principles of Networked Systems.
 
 ***
 
@@ -42,6 +42,6 @@
 
 ***
 
-**smtp**: Simple Mail Transfer Protocol - Det vanligaste kommunikationsprotokollet för att leverera elektronisk post. 
+**smtp**: Simple Mail Transfer Protocol - Det vanligaste kommunikationsprotokollet för att leverera elektronisk post. Använder port 25.
 
 ***
